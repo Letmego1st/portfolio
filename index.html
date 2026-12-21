@@ -1,242 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta https-equiv="X-UA-Compatible" content="IE-edge">
-    <meta name="viewport" content="width=device-width" initial-scale="1.0">
-    <link rel="stylesheet" href="./variable.css">
-    <link rel="stylesheet" href="./style.css">
-    <title>John Elmore</title> | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>John Elmore — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of John Elmore, a full-stack web developer building responsive front ends, REST APIs, and database-backed applications with JavaScript, Node.js, Express, Sequelize, and Mongoose.">
+<meta name="author" content="John Elmore">
+<meta name="theme-color" content="#0b1020">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="John Elmore">
+<meta property="og:type" content="website">
+<meta property="og:title" content="John Elmore — Full-Stack Developer">
+<meta property="og:description" content="Responsive front ends, REST APIs, and database-backed apps. Explore live demos and code.">
+<meta property="og:url" content="https://letmego1st.github.io/portfolio/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5cff'/%3E%3Cstop offset='1' stop-color='%2300c2a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='66' font-family='Arial,sans-serif' font-size='42' font-weight='700' fill='white' text-anchor='middle'%3EJE%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5cff'/%3E%3Cstop offset='1' stop-color='%2300c2a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' fill='url(%23g)'/%3E%3Ctext x='90' y='118' font-family='Arial,sans-serif' font-size='76' font-weight='700' fill='white' text-anchor='middle'%3EJE%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1020; --bg2:#111831; --card:#161f3d; --card2:#1b2750;
+  --text:#f4f6ff; --muted:#b9c2e0; --line:rgba(255,255,255,.12);
+  --violet:#6d5cff; --teal:#00c2a8; --amber:#ffb454; --pink:#ff6b9d;
+  --radius:20px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#8fd8ff}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#111;padding:.6rem 1rem;z-index:50;font-weight:700}
+.skip:focus{left:1rem;top:1rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--text);text-decoration:none;font-weight:800;letter-spacing:.02em}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--teal));color:#fff;font-weight:800}
+.nav nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+.nav nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+.nav nav a:hover{color:var(--text)}
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 3.5rem;background:
+  radial-gradient(700px 380px at 15% -10%,rgba(109,92,255,.45),transparent 60%),
+  radial-gradient(640px 360px at 90% 0%,rgba(0,194,168,.35),transparent 60%),
+  linear-gradient(180deg,var(--bg2),var(--bg))}
+.eyebrow{display:inline-block;padding:.35rem .8rem;border:1px solid var(--line);border-radius:999px;color:#cfe9ff;background:rgba(255,255,255,.06);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,8vw,4.8rem);line-height:1.02;margin:1rem 0 .6rem;letter-spacing:-.02em}
+.grad{background:linear-gradient(90deg,#a99bff,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);max-width:42rem;margin:0 0 1.8rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;border:1px solid var(--line)}
+.btn.primary{background:linear-gradient(135deg,var(--violet),#4a7dff);color:#fff;border:0}
+.btn.ghost{color:var(--text);background:rgba(255,255,255,.05)}
+.stats{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:2.2rem;padding:0;list-style:none}
+.stats li{border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:14px;padding:.7rem 1rem;color:var(--muted);font-size:.92rem}
+.stats strong{color:var(--text);display:block;font-size:1.15rem}
+section{padding:3.2rem 0}
+h2{font-size:clamp(1.7rem,4.5vw,2.3rem);margin:0 0 .5rem;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:44rem;margin:0 0 1.8rem}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.6rem}
+.card h3{margin:0;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);flex:1}
+.thumb{height:110px;border-radius:14px;display:grid;place-items:center;font-size:2rem;font-weight:800;color:rgba(255,255,255,.92);letter-spacing:.04em}
+.t1{background:linear-gradient(135deg,#ff8a5c,#ff6b9d)} .t2{background:linear-gradient(135deg,#2f80ed,#56ccf2)}
+.t3{background:linear-gradient(135deg,#6d5cff,#00c2a8)} .t4{background:linear-gradient(135deg,#f2994a,#f2c94c);color:#3a2a00}
+.t5{background:linear-gradient(135deg,#11998e,#38ef7d);color:#06351f} .t6{background:linear-gradient(135deg,#8e2de2,#ff6a00)}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+.tags li{font-size:.78rem;font-weight:700;color:#cfe9ff;border:1px solid var(--line);padding:.2rem .55rem;border-radius:999px;background:rgba(255,255,255,.05)}
+.links{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+.links a{font-weight:800;text-decoration:none;padding:.55rem 1rem;border-radius:999px;font-size:.92rem}
+.live{background:var(--teal);color:#04231d}
+.code{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.05)}
+.skills{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:760px){.skills{grid-template-columns:repeat(3,1fr)}}
+.about{display:grid;gap:1.2rem}
+@media(min-width:860px){.about{grid-template-columns:1.4fr 1fr}}
+.panel{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel p{color:var(--muted)}
+.contact{text-align:center;background:radial-gradient(560px 260px at 50% 0%,rgba(109,92,255,.35),transparent 65%),rgba(255,255,255,.03);border:1px solid var(--line);border-radius:26px;padding:2.6rem 1.4rem}
+footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.92rem}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
 </head>
-
 <body>
-    <!-- Web View -->
-    <div class="web">
-        <!-- Creates an image for the sidebar -->
-        <img src="./images/side_pane_color.png" class="side-img" />
-        <!-- Shifts contents away from the image so it does not overlap -->
-        <div class="margin-left">
-            <header>
-                <p class="header-title">John Elmore</p>
-                <div class="header-line"></div>
-                <p class="header-title">Full-Stack Web Developer</p>
-            </header>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="John Elmore home"><span class="mark" aria-hidden="true">JE</span> John Elmore</a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#more">Enhanced demos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-            <!-- About Section -->
-            <section class="web-intro-container" id="about-me">
-                <img src="./images/memoji_profile_pic.jpeg" class="selfie" />
-                <div class="about-column">
-                    <h1 class="title-text">About Me</h1>
-                    <p class="page-text">I'm an excited student in the UC Berkeley Full-Stack Web Development Bootcamp. My
-                        passion for web development continues to grow daily! What I have learned is that a successful web developer is one that knows that there's always room to grow
-                        and learn. You may not use every single tool that's offered to you, but it's always good to know that certain tools exist.</p>
-                    <nav class="web-nav-links">
-                        <a href="#about-me" class="web-link">About Me</a>
-                        <a href="#projects" class="web-link">Projects</a>
-                        <a href="#contact"  class="web-link">Contact</a>
-                    </nav>
-                </div>
-            </section>
-
-  
-
-            <!-- Projects Section -->
-<section class="web-view-container" id="projects">
-    <h1 class="title-text-pro">Projects</h1>
-    <a href="https://letmego1st.github.io/Weather_Dashboard/" class="projectA grayscale web-link">
-        <img src="./images/weather_app.png" class="lg-scale grayscale" id="weather-dashboard" alt="Weather Forecaster" />
-    </a>
-    <div class="text-container">
-        <p class="secondary-title-1">Weather Forecaster</p>
-        <p class="secondary-title-1">I built a weather dashboard application with search functionality to find current weather conditions and 5-day forecast weather outlook for multiple cities.</p>
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">Full-Stack Developer</span>
+      <h1>Hi, I’m John Elmore.<br><span class="grad">I build for the web.</span></h1>
+      <p class="lede">From responsive front ends to REST APIs and database-backed applications, I turn ideas into working software with JavaScript, Node.js, Express, and modern tooling — and I keep learning with every build.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View live projects</a>
+        <a class="btn ghost" href="https://github.com/Letmego1st" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+      <ul class="stats" aria-label="Highlights">
+        <li><strong>20</strong> public repositories</li>
+        <li><strong>Full-stack</strong> front end to database</li>
+        <li><strong>Live demos</strong> you can try right now</li>
+      </ul>
     </div>
-</section>
+  </div>
 
-<div class="flex-container">
-                    <a href="https://katemcro.github.io/creativeJuice/" classs="projectB web-link">
-                        <img src="./images/creative_juice.png" class="sm-scale-grayscale"
-                            alt="Creative Juice App" />
-                        <div class="text-container">
-                            <p class="secondary-title-2">Creative Juice</p>
-                            <p class="secondary-title-2"> An interactive front-end application that helps people work through
-                                their creative blocks.</p>
-                        </div>
-                    </a>
-                </div>
-                <div class="flex-container">
-                    <a href="https://pure-brook-05666.herokuapp.com/" class="projectC grayscale web-link">
-                        <img src="./images/Page_Turner.png" width="800" class="lg-scale-grayscale" id="page-turner"
-                            alt="Page Turner Web App" />
-                        <div class="text-container">
-                        </div>
-                    </a>
-
-                </div>
-
-                <div class="flex-container">
-                    <!-- <div class="text-container"> -->
-                            <p class="secondary-title-3"> Page Turner</p>
-                            <p class="secondary-title-3"> A full stack application that allows people to make their own pinterest boards styled with their favorite book covers for inspiration. You can use to site for new recommendations and a journal for books you have already read.</p>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="flex-container-1" id="projects">
-                    <h1 class="title-text-pro">Projects</h1>
-                    <a href="https://horti-helper-5336d8b8d62e.herokuapp.com/" class="projectG grayscale web-link">
-                        <img src="./images/Plantastic pic.png" class="lg-scale grayscale" id="plant-care" alt="Plant Care" />
-                        <div class="text-container-1">
-                            <p class="secondary-title-9">Plant Care Made Simple</p>
-                            <p class="secondary-title-9">Want a place to catalog my plants and make notes for their care so that I can send myself reminders for important care tasks.</p>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="flex-container-1" id="projects">
-                    <h1 class="title-text-pro">Projects</h1>
-                    <a href="https://whispering-beyond-11478.herokuapp.com/notes" class="projectG grayscale web-link">
-                        <img src="./images/Screenshot 2023-05-20 at 6.53.52 AM.png" class="lg-scale grayscale" id="note-taker" alt="Note Taker" />
-                        <div class="text-container-1">
-                            <p class="secondary-title-9">Note Taking Made Simple</p>
-                            <p class="secondary-title-9">Note Taker" is an interactive front-end application designed to assist individuals organizing their tasks.</p>
-                        </div>
-                    </a>
-                </div>
-                
-
-                
-                
-                
-                
-                
-                
-                
-                
-                <!-- <div class="flex-container">
-                    <a href="https://whispering-beyond-11478.herokuapp.com/notes" class="projectD web-link">
-                        <img src="./images/Screenshot 2023-05-20 at 6.53.52 AM.png" class="lg-scale"
-                            alt="Note Taker App" />
-                        <div class="text-container">
-                            <p class="secondary-title-4">02. Note Taker</p>
-                            <p class="secondary-title-4"> "Note Taker" is an interactive front-end application designed to assist individuals organizing their tasks.</p>
-                        </div>
-                    </a>-->
-               
-               
-
-            </section>
-
-            <section class="web-view-container" id="contact">
-                <div class="contact-box">
-                    <h1 class="title-text">Contact Me:</h1>
-                   
-                    <div class="text-container" id="contact-1">
-                        <p class="secondary-title">By Phone</p>
-                        <p class="page-text">+1 (909) 247-0191</p>
-                    </div>
-                    <div class="text-container" id="contact-2">
-                        <p class="secondary-title">By Email</p>
-                        <p class="page-text">imalways1st@me.com</p>
-                    </div>
-                    <div class="text-container" id="contact-3">
-                        <p class="secondary-title">GitHub</p>
-                        <p class="page-text">https://github.com/Letmego1st</p>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Mobile Section begins here -->
-            <div class="mobile">
-                <div class="m-header-container">
-                    <nav class="m-nav-container">
-                        <a href="#m-about" class="m-nav-link">About</a>|
-                        <a href="#m-projects" class="m-nav-link">Projects</a>|
-                        <a href="#m-contact" class="m-nav-link">Contact</a>
-                    </nav>
-                </div>
-                <!-- Mobile About -->
-                <div class="mobile">
-                <section class="m-container m-center" id="m-about">
-                    <h1 class="header-title">About Me</h1>
-                    <img class="m-selfie" src="">
-                    <p class="header"><b>John Elmore</b> | Web Developer</p>
-                    <p class="page-text">An excited student in the UC Berkeley Full-Stack Web Development Bootcamp. My
-                        passion for web development continues to grow daily!</p>
-                </section>
-                </div>
-                <!-- Mobile Projects -->
-                <section id="m-projects" class="m-container">
-                    <div class="m-project">
-                        <h1 class="header-title">Projects</h1>
-                        <a href="https://letmego1st.github.io/Weather_Dashboard/" class="projectA grayscale web-link">
-                            <img src="./images/weather_app.png" class="lg-scale grayscale"
-                                alt="Weather Forecaster" />
-                            <div class="text-container">
-                                <p class="secondary-title">01. Weather Forecaster </p>
-                                <p class="page-text">Created an app where a user can search for the weather of a city
-                                    and save their searches</p>
-                            </div>
-                        </a>
-
-                        <div class="m-containerB">
-                            <a href="https://katemcro.github.io/creativeJuice/" class="projectB web-link">
-                                <img src="./images/creative_juice.png" class="sm-scale-grayscale"
-                                    alt="Creative Juice App" />
-                                <div class="text-container">
-                                    <p class="secondary-title">02. Creative Juice</p>
-                                    <p class="page-text"> An interactive front-end application that helps people work
-                                        through their creative blocks.</p>
-                                </div>
-                            </a>
-                        </div>
-                        <div class="m-containerC">
-                            <a href="" class="projectC web-link">
-                                <img src="./images/Page_Turner.png" class="sm-scale-grayscale"
-                                    alt="Page Turner Web App" />
-                                <div class="text-container">
-                                    <p class="secondary-title">03. Page Turner</p>
-                                    <p class="page-text"> A full stack application that allows people to make their own pinterest boards styled with their favorite book covers for inspiration. You can use to site for new recommendations and a journal for books you have already read.</p>
-                                </div>
-                            </a>
-
-                        </div>
-                </section>
-                <!-- Mobile Contact -->
-                <section id="m-contact" class="m-containerD">
-                    <div class="m-contact-box">
-                        <h1 class="header-title">Contact Me</h1>
-                        <div class="description contact-me">
-                            <p class="secondary-title">By Phone</p>
-                            <p class="page-text">imalways1st@me.com</p>
-                        </div>
-                </section>
-            </div>
-        </div>
-
-        
-
-          <!-- Contact Me Section 
-          <section class="web-view-container" id="contact">
-            <div class="contact-box">
-                <h1 class="title-text">Contact Me</h1>
-                <div class="text-container">
-                    <p class="secondary-title">By Phone</p>
-                    <p class="page-text"></p>
-                </div>
-                <div class="text-container">
-                    <p class="secondary-title">By Email</p>
-                    <p class="page-text">imalways1st@me.com</p>
-                </div>
-                <div class="text-container">
-                    <p class="secondary-title">GitHub</p>
-                    <p class="page-text"></p>
-                </div>
-            </div>
-        </section>-->
-
-
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <div class="reveal">
+        <h2 id="about-h">About me</h2>
+        <p class="sub">I came up through the UC Berkeley Full-Stack Web Development Bootcamp, where I built everything from semantic, accessible marketing pages to authenticated, database-driven applications. My passion for web development keeps growing — the best developers never stop learning, and every project here taught me a new tool worth keeping.</p>
+        <p class="sub">Lately I’ve been modernizing this portfolio, adding live demos across my repositories, and building small, polished browser apps and games.</p>
+      </div>
+      <div class="panel reveal">
+        <h3 style="margin-top:0">What I like building</h3>
+        <ul>
+          <li>Clean, mobile-first interfaces people enjoy using</li>
+          <li>APIs with clear routes, validation, and data models</li>
+          <li>Tools that save time — generators, trackers, dashboards</li>
+          <li>Games and interactive experiments in the browser</li>
+        </ul>
+      </div>
     </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h">Skills</h2>
+      <p class="sub">The stack behind the projects below.</p>
+      <div class="skills">
+        <div class="card reveal"><h3>Front end</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>jQuery</li><li>Day.js</li><li>Handlebars</li><li>Accessibility</li></ul></div>
+        <div class="card reveal"><h3>Back end &amp; data</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Sequelize</li><li>MySQL</li><li>Mongoose</li><li>MongoDB</li><li>Sessions &amp; auth</li></ul></div>
+        <div class="card reveal"><h3>Tools &amp; workflow</h3><ul class="tags"><li>Git &amp; GitHub</li><li>Jest</li><li>Webpack</li><li>Workbox / PWA</li><li>IndexedDB</li><li>localStorage</li><li>Insomnia</li><li>npm</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 id="projects-h">Featured projects</h2>
+      <p class="sub">Live demos — tap one and try it. Code links go straight to each repository.</p>
+      <div class="grid three">
+        <article class="card reveal">
+          <div class="thumb t1" aria-hidden="true">SS</div>
+          <h3>Sunset Slugger</h3>
+          <p>A browser timing game with a sunset ballpark feel — my newest build, playable right in the browser.</p>
+          <ul class="tags"><li>JavaScript</li><li>Game</li><li>HTML/CSS</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/WEB-DEV/sunset-slugger/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/WEB-DEV" target="_blank" rel="noopener">Code</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t2" aria-hidden="true">WD</div>
+          <h3>Weather Dashboard</h3>
+          <p>Search any city for current conditions and a 5-day forecast, with saved search history in the browser.</p>
+          <ul class="tags"><li>Weather API</li><li>JavaScript</li><li>localStorage</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/Weather_Dashboard/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/Weather_Dashboard" target="_blank" rel="noopener">Code</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t3" aria-hidden="true">WS</div>
+          <h3>Work-Day Scheduler</h3>
+          <p>Plan your workday hour by hour with color-coded time blocks that save automatically in the browser.</p>
+          <ul class="tags"><li>JavaScript</li><li>Day.js</li><li>localStorage</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/Work-Day-Scheduler/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/Work-Day-Scheduler" target="_blank" rel="noopener">Code</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t4" aria-hidden="true">CQ</div>
+          <h3>Coding Quiz</h3>
+          <p>A timed coding quiz with score penalties for wrong answers and a saved high-score board.</p>
+          <ul class="tags"><li>JavaScript</li><li>Game</li><li>localStorage</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/quiz/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/quiz" target="_blank" rel="noopener">Code</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t5" aria-hidden="true">PG</div>
+          <h3>Password Generator</h3>
+          <p>Generate a strong random password with your choice of length, numbers, symbols, and letter cases.</p>
+          <ul class="tags"><li>JavaScript</li><li>Security</li><li>CSS</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/Password_Generator/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/Password_Generator" target="_blank" rel="noopener">Code</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb t6" aria-hidden="true">HR</div>
+          <h3>Horiseon Refactor</h3>
+          <p>An accessible, semantic HTML refactor of a marketing agency site for SEO and reputation services.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>Accessibility</li><li>SEO</li></ul>
+          <div class="links"><a class="live" href="https://letmego1st.github.io/horiseon_refactor/" target="_blank" rel="noopener">Live demo</a><a class="code" href="https://github.com/Letmego1st/horiseon_refactor" target="_blank" rel="noopener">Code</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">Enhanced demos</h2>
+      <p class="sub">Freshly enhanced versions of my back-end, CLI, and PWA projects — each rebuilt as an in-browser demo (clearly labeled mock data where the original needs a server or database). These are open as draft pull requests awaiting my review and merge, so they are not live on GitHub Pages yet. Tap a PR to preview the enhanced demo code.</p>
+      <div class="grid">
+        <article class="card reveal"><h3>PWA Text Editor</h3><p>Installable text editor with offline support and IndexedDB storage — enhanced as a real in-browser editor demo with autosave.</p><ul class="tags"><li>PWA</li><li>IndexedDB</li><li>Enhanced demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/Progressive-Web-Applications-Text-Editor/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/Progressive-Web-Applications-Text-Editor" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>Logo Maker</h3><p>Generate a custom SVG logo — enhanced from a terminal tool into a real in-browser generator with live preview and download.</p><ul class="tags"><li>SVG</li><li>Jest</li><li>Enhanced demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/Logo-Maker/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/Logo-Maker" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>README Generator</h3><p>Generate a polished, professional README — enhanced from a CLI into an in-browser form with preview, copy, and download.</p><ul class="tags"><li>Markdown</li><li>Developer tools</li><li>Enhanced demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/Node.js-Challenge-Readme-Generator/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/Node.js-Challenge-Readme-Generator" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>Note Taker</h3><p>Write, save, and revisit notes — enhanced as a working in-browser notes app using local storage.</p><ul class="tags"><li>Express</li><li>Notes</li><li>Enhanced demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/Note_Taker/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/Note_Taker" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>MVC Tech Blog</h3><p>Full-stack tech blog with accounts, posts, and comments — enhanced demo uses clearly labeled mock data; original is Express, Sequelize, and MySQL.</p><ul class="tags"><li>Express</li><li>Sequelize</li><li>Mock demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/MVC-Tech-Blog/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/MVC-Tech-Blog" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>E-commerce API</h3><p>REST API for products, categories, and tags — enhanced demo is a labeled mock API explorer; original is Express, Sequelize, and MySQL.</p><ul class="tags"><li>REST API</li><li>Sequelize</li><li>Mock demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/E-commerce/pull/2" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/E-commerce" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>NoSQL Social Network API</h3><p>Users, thoughts, reactions, and friends — enhanced demo uses labeled mock data; original is Express, Mongoose, and MongoDB.</p><ul class="tags"><li>Mongoose</li><li>MongoDB</li><li>Mock demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/NoSQL-Social-Network-API/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/NoSQL-Social-Network-API" target="_blank" rel="noopener">Code</a></div></article>
+        <article class="card reveal"><h3>Employee Tracker</h3><p>Manage departments, roles, and staff — enhanced demo is a labeled mock with sample tables; original is a MySQL command-line app.</p><ul class="tags"><li>MySQL</li><li>CLI</li><li>Mock demo</li></ul><div class="links"><a class="live" href="https://github.com/Letmego1st/SQL-Challenge-Employee-Tracker/pull/1" target="_blank" rel="noopener">Demo PR — awaiting merge</a><a class="code" href="https://github.com/Letmego1st/SQL-Challenge-Employee-Tracker" target="_blank" rel="noopener">Code</a></div></article>
+      </div>
+      <p class="sub" style="margin-top:1.4rem">Also new: a Color Generator app and this portfolio as a phone-friendly app — links will be added here once they are published.</p>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="contact reveal">
+        <h2 id="contact-h">Let’s build something</h2>
+        <p class="sub" style="margin-left:auto;margin-right:auto">The best way to reach me and see what I’m working on is GitHub — every project above links to its code.</p>
+        <a class="btn primary" href="https://github.com/Letmego1st" target="_blank" rel="noopener">Find me on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> John Elmore · Built with HTML, CSS, and JavaScript · <a href="https://github.com/Letmego1st/portfolio" target="_blank" rel="noopener">Source on GitHub</a></div>
+</footer>
+
+<script>
+(function(){
+  var y=document.getElementById('year');
+  if(y){y.textContent=new Date().getFullYear();}
+  var els=document.querySelectorAll('.reveal');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
 </body>
-
 </html>
