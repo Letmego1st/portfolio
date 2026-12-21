@@ -9,7 +9,7 @@ Personal portfolio showcasing John Elmore's full-stack projects, skills, and web
 - Hero and about sections introducing John as a full-stack developer
 - Skills overview: front end, back end & data, tools & workflow
 - Featured projects with live demo and code links (Sunset Slugger, Weather Dashboard, Work-Day Scheduler, Coding Quiz, Password Generator, Horiseon Refactor)
-- Enhanced demos: 8 enhanced in-browser demos (PWA editor, Logo Maker, README Generator, Note Taker, and labeled mocks for MVC Tech Blog, E-commerce, NoSQL API, and Employee Tracker) linking to their draft PRs awaiting merge — not yet live on Pages
+- Enhanced demos: 8 enhanced in-browser demos (PWA editor, Logo Maker, README Generator, Note Taker, and labeled mocks for MVC Tech Blog, E-commerce, NoSQL API, and Employee Tracker) most demo PRs merged into main with GitHub Pages activation pending (Logo Maker and README Generator ready to merge) — demo URLs not yet live
 - Contact section linking to [GitHub](https://github.com/Letmego1st)
 
 ## Tech
