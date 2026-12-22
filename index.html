@@ -85,6 +85,10 @@ h2{font-size:clamp(1.7rem,4.5vw,2.3rem);margin:0 0 .5rem;letter-spacing:-.01em}
 .panel{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
 .panel p{color:var(--muted)}
 .contact{text-align:center;background:radial-gradient(560px 260px at 50% 0%,rgba(109,92,255,.35),transparent 65%),rgba(255,255,255,.03);border:1px solid var(--line);border-radius:26px;padding:2.6rem 1.4rem}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.2rem}
+.contact-email{display:block;margin:1rem auto 0;max-width:26rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,var(--card2),var(--card));color:var(--text);text-decoration:none}
+.contact-email small{display:block;color:#8fb8dd;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem}
+.contact-email strong{font-size:1.1rem;word-break:break-all}
 footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.92rem}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -231,8 +235,12 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--mute
     <div class="wrap">
       <div class="contact reveal">
         <h2 id="contact-h">Let’s build something</h2>
-        <p class="sub" style="margin-left:auto;margin-right:auto">The best way to reach me and see what I’m working on is GitHub — every project above links to its code.</p>
-        <a class="btn primary" href="https://github.com/Letmego1st" target="_blank" rel="noopener">Find me on GitHub</a>
+        <p class="sub" style="margin-left:auto;margin-right:auto">Reach me by email, or see what I’m working on over on GitHub — every project above links to its code.</p>
+        <a class="contact-email" href="mailto:imalways1st@me.com"><small>By email</small><strong>imalways1st@me.com</strong></a>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:imalways1st@me.com">Email me</a>
+          <a class="btn ghost" href="https://github.com/Letmego1st" target="_blank" rel="noopener">Find me on GitHub</a>
+        </div>
       </div>
     </div>
   </section>
